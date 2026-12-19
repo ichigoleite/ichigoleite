@@ -107,7 +107,7 @@ To learn more, check out my website, https://ichigoleite.com.
 - **Name**: innermachinations  
   **Description**: a miitomo question compilation  
   **URL**: https://github.com/ichigoleite/innermachinations)  
-  **Occurred**: 2 months ago  
+  **Occurred**: 3 months ago  
 
 
 ## Most stars
