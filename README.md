@@ -97,12 +97,12 @@ To learn more, check out my website, https://ichigoleite.com.
 - **Name**: IntelliEncoder-1  
   **Description**:   
   **URL**: https://github.com/ichigoleite/IntelliEncoder-1)  
-  **Occurred**: 2 months ago  
+  **Occurred**: 3 months ago  
   
 - **Name**: wilb-ad-data  
   **Description**: Advertisement data for WILB  
   **URL**: https://github.com/ichigoleite/wilb-ad-data)  
-  **Occurred**: 2 months ago  
+  **Occurred**: 3 months ago  
   
 - **Name**: innermachinations  
   **Description**: a miitomo question compilation  
